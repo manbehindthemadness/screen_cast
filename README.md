@@ -7,7 +7,7 @@ Send a still image, playlist, folder of numbered frames or video file to a Googl
 Use Python 3.11 or later. For another project, install directly from a local Git checkout.
 
 ```sh
-python -m pip install 'tvcast @ git+file:///absolute/path/to/tv-cast@main'
+python -m pip install 'git+file:///absolute/path/to/tv-cast@main'
 ```
 
 From a checkout, choose the installation that fits your application.
