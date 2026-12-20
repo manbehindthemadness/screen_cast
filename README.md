@@ -4,7 +4,13 @@ Send a still image, playlist, folder of numbered frames or video file to a Googl
 
 ## Install
 
-Use Python 3.11 or later. For another project, install directly from a local Git checkout.
+Use Python 3.11 or later. Install the library directly from GitHub over SSH.
+
+```sh
+python -m pip install 'git+ssh://git@github.com/manbehindthemadness/screen_cast.git@main'
+```
+
+For development, you can also install from a local Git checkout.
 
 ```sh
 python -m pip install 'git+file:///absolute/path/to/tv-cast@main'
