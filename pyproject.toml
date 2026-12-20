@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tvcast"
+version = "0.1.0"
+description = "Cast local images, slideshows, frame sequences and video to Google Cast or DLNA receivers"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = [
+    "PyChromecast>=14.1.1,<15",
+    "async-upnp-client>=0.49.2,<0.50",
+    "aiohttp>=3.12,<4",
+]
+
+[project.optional-dependencies]
+video = ["imageio-ffmpeg>=0.6,<1", "Pillow>=10,<14"]
+desktop = ["Pillow>=10,<14", "imageio-ffmpeg>=0.6,<1"]
+
+[project.scripts]
+tvcast = "tvcast.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 105
